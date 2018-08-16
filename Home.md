@@ -1,5 +1,6 @@
 Welcome to the course-effective-android-testing wiki!
 
+https://goo.gl/RnTYJ4
 
 ### Issue 1  :: Build.gradle
 ```
