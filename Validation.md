@@ -11,3 +11,15 @@ if(TextUtils.isEmpty(password)) {
     return;
 }
 ```
+
+### 2. Create new Validation class
+```
+public class Validation {
+
+    public boolean isEmpty(String input) {
+        return input == null ||
+                input.trim().length() == 0;
+    }
+
+}
+```
