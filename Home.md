@@ -61,3 +61,24 @@ task jacocoTestReport(type: JacocoReport, dependsOn: ['testDebugUnitTest', 'crea
     ])
 }
 ```
+
+### Issue 5 :: Code to handle onLogin()
+```
+public void onSubmit(View view) {
+        EditText edtEmail = findViewById(R.id.edtEmail);
+        EditText edtPassword = findViewById(R.id.edtPassword);
+        String email = edtEmail.getText().toString();
+        String password = edtPassword.getText().toString();
+
+        Intent intent = new Intent(this, ResultActivity.class);
+
+        if("somkiat@gmail.com".equals(email) &&
+           "12345".equals(password)) {
+            intent.putExtra("result", "Success");
+        } else {
+            intent.putExtra("result", "BAD");
+        }
+
+        startActivity(intent);
+}
+```
