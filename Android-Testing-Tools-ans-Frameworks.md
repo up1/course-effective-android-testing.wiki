@@ -14,3 +14,4 @@
 
 # Others
 * https://github.com/JakeWharton/okhttp-idling-resource
+* https://github.com/googlesamples/android-architecture
