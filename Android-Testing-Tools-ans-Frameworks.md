@@ -11,3 +11,6 @@
 # 2. JVM testing (Non-device testing)
 * [JUnit](https://junit.org/junit5/)
 * [Robolectric](http://robolectric.org/)
+
+# Others
+* https://github.com/JakeWharton/okhttp-idling-resource
