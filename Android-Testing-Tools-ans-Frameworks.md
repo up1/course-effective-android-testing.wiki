@@ -22,4 +22,5 @@
 * https://github.com/JakeWharton/okhttp-idling-resource
 * https://github.com/googlesamples/android-architecture
 * https://github.com/square/okhttp/tree/master/mockwebserver
+* https://fastlane.tools/
 
